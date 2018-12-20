@@ -1,6 +1,6 @@
 Welcome to the oeplatform wiki!
 
-This is the place to aderess your questions on how to use the OEP / oedb.
+This is the place to address your questions on how to use the OEP / oedb.
 
 ***
 
