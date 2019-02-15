@@ -12,8 +12,8 @@ This is the place to address your questions on how to use the OEP / oedb.
 1. Download and install [Anaconda](https://www.anaconda.com/download/) with Python 3
 1. Download the file [requirement_oep-api.yml
 ](https://github.com/OpenEnergyPlatform/examples/tree/master/api/requirement_oep-api.yml) from this GitHub
-* By downloading the full repository in your Git
-* Or by: click on file -> click 'Raw' (located top left beside 'Blame' and 'History'. -> right click with mouse -> save site as ... -> select location and save
+   * By downloading the full repository in your Git
+   * Or by: click on file -> click 'Raw' (located top left beside 'Blame' and 'History'. -> right click with mouse -> save site as ... -> select location and save
 1. Create a new [conda environment](https://conda.io/docs/commands/env/conda-env-create.html) using the file `conda env create --name oep-api -f ENTER_PATH_HERE\requirement_oep-api.yml`
 1. Activate the new env `activate oep-api`
 
@@ -21,8 +21,8 @@ This is the place to address your questions on how to use the OEP / oedb.
 1. Login on [OEP](http://oep.iks.cs.ovgu.de/login/?next=/) and click your user name and receive your **token**
 
 1. Download the Jupyter Notebook [ Tutorials](https://github.com/OpenEnergyPlatform/examples/tree/master/api)
-* By downloading the full repository in your Git (which you might already have done)
-* Or by: click on file -> click 'Raw' (located top left beside 'Blame' and 'History'. -> right click with mouse -> save site as ... -> select location and save
+   * By downloading the full repository in your Git (which you might already have done)
+   * Or by: click on file -> click 'Raw' (located top left beside 'Blame' and 'History'. -> right click with mouse -> save site as ... -> select location and save
 1. Start a Jupyter Notebook with `jupyter notebook`
 
 1. Enjoy the API tutorials
