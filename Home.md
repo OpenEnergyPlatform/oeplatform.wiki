@@ -12,7 +12,7 @@ This is the place to address your questions on how to use the OEP / oedb.
 1. Download and install [Anaconda](https://www.anaconda.com/download/) with Python 3
 1. Download the file [requirement_oep-api.yml
 ](https://github.com/OpenEnergyPlatform/examples/tree/master/api/requirement_oep-api.yml) from this GitHub
-1. Create a new [conda environment](https://conda.io/docs/commands/env/conda-env-create.html) using the file `conda env create -f requirement_oep-api.yml`
+1. Create a new [conda environment](https://conda.io/docs/commands/env/conda-env-create.html) using the file `conda env create --name oep-api -f ENTER_PATH_HERE\requirement_oep-api.yml`
 1. Activate the new env `activate oep-api`
 
 1. Register to the [openmod Wiki](https://wiki.openmod-initiative.org/wiki/Main_Page) and create an [openmod profile](https://wiki.openmod-initiative.org/index.php?title=Special:UserLogin&returnto=Main+Page)
