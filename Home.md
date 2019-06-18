@@ -14,7 +14,7 @@ This is the place to address your questions on how to use the OEP / oedb.
 ](https://github.com/OpenEnergyPlatform/examples/tree/master/api/requirement_oep-api.yml) from this GitHub
    * By downloading the full repository in your Git
    * Or by: click on file -> click 'Raw' (located top left beside 'Blame' and 'History'. -> right click with mouse -> save site as ... -> select location and save
-1. Create a new [conda environment](https://conda.io/docs/commands/env/conda-env-create.html) using the file `conda env create --name oep-api -f ENTER_PATH_HERE\requirement_oep-api.yml`
+1. Create a new [conda environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands) using the file `conda env create --name oep-api -f ENTER_PATH_HERE\requirement_oep-api.yml`
 1. Activate the new env `activate oep-api`
 
 1. Register to the [openmod Wiki](https://wiki.openmod-initiative.org/wiki/Main_Page) and create an [openmod profile](https://wiki.openmod-initiative.org/index.php?title=Special:UserLogin&returnto=Main+Page)
