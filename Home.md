@@ -18,7 +18,7 @@ This is the place to address your questions on how to use the OEP / oedb.
 1. Activate the new env `activate oep-api`
 
 1. Register to the [openmod Wiki](https://wiki.openmod-initiative.org/wiki/Main_Page) and create an [openmod profile](https://wiki.openmod-initiative.org/index.php?title=Special:UserLogin&returnto=Main+Page)
-1. Login on [OEP](http://oep.iks.cs.ovgu.de/login/?next=/) and click your user name and receive your **token**
+1. Login on [OEP](https://openenergy-platform.org/user/login/?next=/) and click your user name and receive your **token**
 
 1. Download the Jupyter Notebook [ Tutorials](https://github.com/OpenEnergyPlatform/examples/tree/master/api)
    * By downloading the full repository in your Git (which you might already have done)
